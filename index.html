@@ -11,8 +11,8 @@
     <meta property="og:description" content="수업이 끝날 때까지 60초. 터지지 않고 버틸 수 있을까?" />
     <script>if (/[?&]reel=1(&|$)/.test(location.search)) document.documentElement.className = 'reel';</script>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-DjpWKnS-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CWzPb5et.css">
+    <script type="module" crossorigin src="./assets/index-Yhc5OYC1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BVhIItz0.css">
   </head>
   <body>
     <main id="app" data-pov="student" data-phase="ready" data-zone="quiet">
@@ -38,6 +38,7 @@
       </div>
 
       <div class="hud gauge" id="gauge">
+        <p class="alarm" id="alarm" role="status" hidden></p>
         <span class="name">소리</span>
         <div class="track sound" id="sound-track">
           <div class="fill" id="sound-fill"></div>
@@ -60,7 +61,7 @@
           </div>
         </div>
         <div class="action">
-          <p id="card-text">꾹 눌러 조금씩, 선생님이 돌아보면 얼음!</p>
+          <p id="card-text">눌러서 가스 빼기, 선생님이 보면 얼음!</p>
           <!-- 시점 고르기: 지금은 숨겨 둔다. 선생님편은 주소 끝의 ?pov=teacher로만 연다 -->
           <div class="povs" id="povs" role="group" aria-label="시점" hidden>
             <button type="button" data-pov="teacher" aria-pressed="true">선생님</button>
@@ -86,14 +87,11 @@
         </div>
         <div class="join" id="rank-join">
           <div class="name">
-            <strong>내 닉네임</strong>
+            <strong>내 닉네임 쓰기</strong>
             <button id="join-again" class="plain" type="button">아무거나 뽑기</button>
           </div>
-          <div class="pick" id="join-name">
-            <select aria-label="닉네임 앞 낱말"></select>
-            <select aria-label="닉네임 뒤 낱말"></select>
-            <select aria-label="닉네임 숫자"></select>
-          </div>
+          <input id="join-name" type="text" aria-label="내 닉네임" aria-describedby="join-hint" maxlength="12" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" />
+          <p id="join-hint" class="hint" role="status"></p>
           <button id="join-school" class="plain" type="button"></button>
           <button id="join-ok" class="go" type="button"></button>
           <p>이 이름, 학교, 점수, 버틴 시간, 날짜만 저장해요. 개인 랭킹에 학교는 나오지 않아요.</p>
