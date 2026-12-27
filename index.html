@@ -4,18 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <meta name="theme-color" content="#e2bd8a" />
-    <title>방귀 참는 선생님</title>
-    <meta name="description" content="수업이 끝날 때까지 60초. 들키지 않고 버틸 수 있을까?" />
+    <title>방귀 참는 학생</title>
+    <meta name="description" content="수업이 끝날 때까지 60초. 터지지 않고 버틸 수 있을까?" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="방귀 참는 선생님" />
-    <meta property="og:description" content="수업이 끝날 때까지 60초. 들키지 않고 버틸 수 있을까?" />
-    <script>if (/[?&]reel=1(&|$)/.test(location.search)) document.documentElement.className = 'reel';</script>
+    <meta property="og:title" content="방귀 참는 학생" />
+    <meta property="og:description" content="수업이 끝날 때까지 60초. 터지지 않고 버틸 수 있을까?" />
+    <script>if (/[?&]reel=1(&|$)/.test(location.search) && /[?&]pov=teacher(&|$)/.test(location.search)) document.documentElement.className = 'reel';</script>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-DZnYKlK0.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BsQ7yGKq.css">
+    <script type="module" crossorigin src="./assets/index-DdVwyfJR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-krwXR7NE.css">
   </head>
   <body>
-    <main id="app" data-phase="ready" data-zone="quiet">
+    <main id="app" data-pov="student" data-phase="ready" data-zone="quiet">
       <canvas id="scene" aria-hidden="true"></canvas>
 
       <div class="hud top">
@@ -51,7 +51,7 @@
 
       <div class="overlay" id="overlay">
         <div class="headline">
-          <h1 id="card-title">방귀 참는 <br />선생님</h1>
+          <h1 id="card-title">방귀 참는 <br />학생</h1>
           <div class="result" id="result" hidden>
             <p class="score" id="result-score"></p>
             <p class="badge" id="result-title"></p>
@@ -60,8 +60,9 @@
           </div>
         </div>
         <div class="action">
-          <p id="card-text">꾹 눌러 조금씩, 안전선 넘기 전에 손 떼기</p>
-          <div class="povs" id="povs" role="group" aria-label="시점">
+          <p id="card-text">꾹 눌러 조금씩, 선생님이 돌아보면 얼음!</p>
+          <!-- 시점 고르기: 지금은 숨겨 둔다. 선생님편은 주소 끝의 ?pov=teacher로만 연다 -->
+          <div class="povs" id="povs" role="group" aria-label="시점" hidden>
             <button type="button" data-pov="teacher" aria-pressed="true">선생님</button>
             <button type="button" data-pov="student" aria-pressed="false">학생</button>
           </div>
